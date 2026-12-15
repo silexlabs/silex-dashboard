@@ -9,6 +9,8 @@ rgpd:
   feedbackCheck: Allow contact for debugging and feedback
   nlCheck: Subscribe to our newsletter
 help: >-
+  Looking for Framagit or another GitLab? The online version only connects to GitLab.com. <a href="https://www.silex.me/download/" target="_blank">Use Silex Desktop</a>.
+  <br><br>
   Looking for FTP or the zip download? The online version no longer has them. <a href="https://docs.silex.me/designer/publishing/overview/#publish-to-your-own-web-host-with-ftp-or-sftp" target="_blank">See how to publish now</a>.
   <br><br>
   Do you need help? Check <a href="https://docs.silex.me/en/user/login" target="_blank">the documentation</a>.
